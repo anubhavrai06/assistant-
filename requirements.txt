@@ -1,0 +1,11 @@
+# AAIRA Python dependencies
+# Install on macOS (Apple Silicon recommended for mlx-whisper).
+
+Pillow
+PySide6
+mlx-whisper
+mss
+numpy
+scipy
+sounddevice
+PyAutoGUI
